@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <Version>0.3.0-beta11</Version>
+    <FileVersion>0.3.0.11</FileVersion>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <UseWPF>true</UseWPF>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>hejo-win</AssemblyName>
+    <AssemblyTitle>해조</AssemblyTitle>
+    <Product>해조</Product>
+    <RootNamespace>OsdWin</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>hejo.ico</ApplicationIcon>
+    <SatelliteResourceLanguages>ko</SatelliteResourceLanguages>
+    <InvariantGlobalization>false</InvariantGlobalization>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <NoWarn>CA1416;CS8632;WFO1000</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Pretendard 1.3.9 (SIL OFL 1.1, fonts\OFL-Pretendard.txt): 앱 안에서만 불러 쓴다(시스템에 설치하지 않음) -->
+    <EmbeddedResource Include="fonts\Pretendard-*.ttf" LogicalName="font.%(Filename)%(Extension)" />
+    <None Include="fonts\OFL-Pretendard.txt" CopyToOutputDirectory="PreserveNewest" Link="licenses\OFL-Pretendard.txt" />
+  </ItemGroup>
+</Project>

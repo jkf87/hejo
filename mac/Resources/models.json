@@ -1,0 +1,96 @@
+{
+ "version": 1,
+ "note": "모델 목록. measured=false 인 모델은 화면에 '추천'으로 적지 않는다.",
+ "local_models": [
+  {
+   "id": "pending-holo",
+   "name": "로컬 모델 (준비 중)",
+   "status": "placeholder",
+   "measured": false,
+   "about": "이 맥에서 돌릴 모델은 아직 정하지 않았습니다. 다른 컴퓨터의 서버에 붙는 길은 지금 쓸 수 있습니다.",
+   "source": "",
+   "license": "",
+   "min_ram_gb": 0,
+   "files": [],
+   "server": {
+    "kind": "openai-compatible",
+    "port": 8080,
+    "command": []
+   }
+  }
+ ],
+ "voice_models": [
+  {
+   "id": "cohere2_ko",
+   "name": "머딕 Cohere 2.0 용어 강화 (8bit)",
+   "repo": "JUNGU/murdic-cohere-transcribe-2.0-ko-terms-8bit",
+   "revision": "fe198f2ad23f75bc8994f9c0de8322b74fcce752",
+   "source": "https://huggingface.co/JUNGU/murdic-cohere-transcribe-2.0-ko-terms-8bit",
+   "license": "Apache-2.0",
+   "folder": "JUNGU--murdic-cohere-transcribe-2.0-ko-terms-8bit",
+   "marker": ".murdic-complete",
+   "files": [
+    {
+     "path": "LICENSE",
+     "size": 11357,
+     "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+     "url": "https://huggingface.co/JUNGU/murdic-cohere-transcribe-2.0-ko-terms-8bit/resolve/fe198f2ad23f75bc8994f9c0de8322b74fcce752/LICENSE"
+    },
+    {
+     "path": "chat_template.jinja",
+     "size": 1921,
+     "sha256": "54a355aeca36937a3152140f93316847497717c68bdcbd534ec0db154812746c",
+     "url": "https://huggingface.co/JUNGU/murdic-cohere-transcribe-2.0-ko-terms-8bit/resolve/fe198f2ad23f75bc8994f9c0de8322b74fcce752/chat_template.jinja"
+    },
+    {
+     "path": "config.json",
+     "size": 2939,
+     "sha256": "82ec7595335788c6a4fb8394b65cc94df5f03627d03b6916ce5c40761f2636c4",
+     "url": "https://huggingface.co/JUNGU/murdic-cohere-transcribe-2.0-ko-terms-8bit/resolve/fe198f2ad23f75bc8994f9c0de8322b74fcce752/config.json"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 251,
+     "sha256": "3e0796b21e73ef5741c8c383f2a1ee6de5ec36181ffbbf845e5d9f48c62cdcbb",
+     "url": "https://huggingface.co/JUNGU/murdic-cohere-transcribe-2.0-ko-terms-8bit/resolve/fe198f2ad23f75bc8994f9c0de8322b74fcce752/generation_config.json"
+    },
+    {
+     "path": "model.safetensors",
+     "size": 2567665059,
+     "sha256": "b0c88e7fff3bdbbc091787e5ddabfc629ff6c5e38e0bb39a2bb1c10318c8d6f9",
+     "url": "https://huggingface.co/JUNGU/murdic-cohere-transcribe-2.0-ko-terms-8bit/resolve/fe198f2ad23f75bc8994f9c0de8322b74fcce752/model.safetensors"
+    },
+    {
+     "path": "model.safetensors.index.json",
+     "size": 238569,
+     "sha256": "6b7e26740d5bca27189ccf01dd7ad9b51a1c31cc1c73ec9cc83ce7befde6cf13",
+     "url": "https://huggingface.co/JUNGU/murdic-cohere-transcribe-2.0-ko-terms-8bit/resolve/fe198f2ad23f75bc8994f9c0de8322b74fcce752/model.safetensors.index.json"
+    },
+    {
+     "path": "processor_config.json",
+     "size": 1187,
+     "sha256": "c6b8badb39b4621af0348edf9c2fca088ff178d8b6e664933c5023ced493b773",
+     "url": "https://huggingface.co/JUNGU/murdic-cohere-transcribe-2.0-ko-terms-8bit/resolve/fe198f2ad23f75bc8994f9c0de8322b74fcce752/processor_config.json"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 4086,
+     "sha256": "d385b32b139031cd70ae6d5010b6ad47803e4e5e672418a8e2a10353eddb09bf",
+     "url": "https://huggingface.co/JUNGU/murdic-cohere-transcribe-2.0-ko-terms-8bit/resolve/fe198f2ad23f75bc8994f9c0de8322b74fcce752/special_tokens_map.json"
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 1816684,
+     "sha256": "e1d0e811976d86979b8d4320d26b52c626b45588b1d9bb39846613bdb054fee5",
+     "url": "https://huggingface.co/JUNGU/murdic-cohere-transcribe-2.0-ko-terms-8bit/resolve/fe198f2ad23f75bc8994f9c0de8322b74fcce752/tokenizer.json"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 4238,
+     "sha256": "9acb489676f6933e83f121cb0974d1f055b283dca5b7bf7c99cc647c7942abc3",
+     "url": "https://huggingface.co/JUNGU/murdic-cohere-transcribe-2.0-ko-terms-8bit/resolve/fe198f2ad23f75bc8994f9c0de8322b74fcce752/tokenizer_config.json"
+    }
+   ]
+  }
+ ]
+}

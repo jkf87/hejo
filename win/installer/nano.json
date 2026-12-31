@@ -1,0 +1,27 @@
+{
+ "name": "cohere-transcribe-2.0-nano-ko-mobile",
+ "about": "한국어에 맞게 조정한 한국어 받아쓰기(ONNX 4비트, CPU). 원본 Cohere Transcribe 2.0 Nano, Apache-2.0. 저장소에 넣지 않는다. release.ps1 이 빌드 기기의 C:\\osdbuild\\models\\nano-ko\\ 에서 크기·해시를 맞춰 묶음 voice\\nano\\ 로 넣는다.",
+ "source_dir": "C:\\osdbuild\\models\\nano-ko",
+ "files": [
+  {
+   "file": "encoder.onnx",
+   "size": 199349163,
+   "sha256": "ef0847385a1028f43c6e49e1456173dd86a147ead5f71607d907085495d57206"
+  },
+  {
+   "file": "decoder.onnx",
+   "size": 57120864,
+   "sha256": "c4407f8913319508d03b7b3dd48637db55e02b7ea7bd2b0ae4505b55005a62ec"
+  },
+  {
+   "file": "vocab.json",
+   "size": 167497,
+   "sha256": "06cf4483201b15715f803a9fb2576a3b7083128ef2ca3fc88e1e90aa067f929d"
+  },
+  {
+   "file": "LICENSE",
+   "size": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  }
+ ]
+}

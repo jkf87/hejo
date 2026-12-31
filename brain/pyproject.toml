@@ -1,0 +1,24 @@
+[project]
+name = "hejo"
+version = "0.3.0-beta11"
+license = "AGPL-3.0-or-later"
+description = "Hejo (해조) desktop assistant for macOS and Windows"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp>=2.4.1",
+    "pillow>=13.0.0",
+]
+
+[project.scripts]
+hejo = "hejo.cli:main"
+openskydive = "hejo.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.11.20,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

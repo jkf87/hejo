@@ -1,0 +1,6 @@
+out/*
+!out/box_figure.png
+!out/accuracy.json
+!out/reask.json
+!out/unrelated.json
+!out/truth.json

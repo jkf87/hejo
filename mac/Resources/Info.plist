@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleIdentifier</key><string>local.hejo.mac</string>
+  <key>CFBundleName</key><string>hejo</string>
+  <key>CFBundleDisplayName</key><string>해조</string>
+  <key>CFBundleIconFile</key><string>AppIcon</string>
+  <key>CFBundleExecutable</key><string>hejo</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleShortVersionString</key><string>0.3.0-beta11</string>
+  <key>CFBundleVersion</key><string>11</string>
+  <key>LSMinimumSystemVersion</key><string>14.0</string>
+  <key>LSUIElement</key><true/>
+  <key>NSMicrophoneUsageDescription</key><string>해조는 말하기 키를 누르는 동안 지시를 녹음합니다. 소리는 이 맥 안에서만 처리합니다.</string>
+  <key>NSHighResolutionCapable</key><true/>
+</dict>
+</plist>

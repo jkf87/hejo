@@ -1,0 +1,75 @@
+# 실행 기록 (이 맥에만 둔다: 화면 그림이 들어 있다)
+runs/
+
+# 빌드 산출물
+mac/build/
+mac/build_prev/
+mac/build_next/
+mac/.build
+build/
+dist/
+*.egg-info
+.pytest_cache/
+
+# 컴파일된 도구(소스 .swift에서 다시 만든다)
+bench/tools/ocr
+bench/tools/locked
+launch/tools/blank
+launch/tools/tidy
+
+# Python
+.venv
+__pycache__/
+*.py[oc]
+
+# 측정 결과·음성
+bench/results/
+bench/audio/
+*.wav
+
+# 로그
+*.log
+
+# 작업 문서
+TASK_*
+FIX_*
+NOTE_*
+REPORT_*
+SEED.md
+seed/
+start.sh
+
+# launch/ 실행 흔적
+launch/panes.txt
+launch/brain_pane.txt
+launch/started_at*
+launch/*_sent.txt
+launch/w[0-9]*.sh
+launch/watch.py
+
+# 도구
+.claude/
+.DS_Store
+
+# 로컬 모델 파일과 기록 (레포에 올리지 않음)
+local/models/
+local/**/*.log
+local/**/*.pid
+*.gguf
+
+# 로컬 모델 측정 원자료(실제 화면에서 읽은 글이 들어 있음)
+bench/local/results/*.jsonl
+bench/local/problems.json
+bench/local/private.json
+runs-parity/
+runs-kakao/
+
+# 로컬 모델 시험 원자료(실제 화면에서 읽은 글이 들어 있다)
+bench/local/results/local35/
+bench/local/results/kormo/
+private_words.txt
+bench/local/results/holo/
+design/*.html
+design/*.png
+design/now/
+design/apply/
